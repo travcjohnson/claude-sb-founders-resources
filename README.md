@@ -10,8 +10,8 @@ Everything referenced in today's session (Sat July 18, 2026 · Kiva Cowork, Sant
 - The ladder framework distilled: [`ai-native-ladder.md`](ai-native-ladder.md)
 
 ## Stay connected
-- Santa Barbara / SoCal Claude community: https://claudeoc.com
-- Events: https://lu.ma/claudeoc
+- Santa Barbara / SoCal Claude community: https://claudesocal.com/cities-santa-barbara
+- Events: https://claudesocal.com/events
 - Post today with **#claudeinsantabarbara** (raffle entry) and **#claudecommunity**
 
 ## Claude Code
